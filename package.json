@@ -1,0 +1,24 @@
+{
+  "name": "thinkfortip-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w api-gateway\" \"npm run dev -w blog-service\" \"npm run dev -w career-service\" \"npm run dev -w auth-service\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.4",
+    "slugify": "^1.6.6"
+  },
+  "type": "module"
+}
